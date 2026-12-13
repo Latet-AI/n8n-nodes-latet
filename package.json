@@ -1,6 +1,6 @@
 {
 	"name": "@latet-ai/n8n-nodes-latet",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"description": "n8n nodes for the applications API of a Latet server: find, mask, restore and forget personal data and secrets in the texts of a workflow",
 	"license": "MIT",
 	"homepage": "https://latet.ai",
